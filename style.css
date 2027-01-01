@@ -277,3 +277,30 @@ nav a:hover {
     color: white;
     transform: translateY(-5px);
 }
+
+/* Individual Skill Cards */
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    display: inline-block;
+    background-color: white;
+    color: #14243A;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 1px solid #0D9488;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.skill-list span:hover {
+    background-color: #0D9488;
+    color: white;
+    transform: translateY(-5px);
+}
