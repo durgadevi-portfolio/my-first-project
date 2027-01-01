@@ -239,3 +239,41 @@ nav a {
 nav a:hover {
     color: #5EEAD4;
 }
+
+/* About Section */
+
+#about {
+    background-color: #ffffff;
+    padding: 90px 15%;
+}
+
+#about h2 {
+    color: #14243A;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#about p {
+    color: #526174;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Skills Section */
+
+#skills {
+    background-color: #f4f7fa;
+}
+
+#skills p {
+    border: 1px solid #e2e8f0;
+    transition: 0.3s ease;
+}
+
+#skills p:hover {
+    background-color: #0D9488;
+    color: white;
+    transform: translateY(-5px);
+}
