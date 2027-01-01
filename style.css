@@ -190,3 +190,52 @@ footer {
 .project p {
     color: #555;
 }
+
+/* Professional Home Section */
+
+#home {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+}
+
+#home h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0f766e;
+    transform: translateY(-4px);
+}
+
+/* Navigation Hover */
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #5EEAD4;
+}
