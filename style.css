@@ -304,3 +304,29 @@ nav a:hover {
     color: white;
     transform: translateY(-5px);
 }
+/* Skills Hover Effect */
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    background-color: white;
+    color: #14243A;
+    padding: 15px 30px;
+    border: 1px solid #0D9488;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-list span:hover {
+    background-color: #0D9488;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
